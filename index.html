@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Rohan Pawar</title>
+<meta name="claude:search" content="Personal portfolio website of Rohan Pawar, a digital forensics and incident response professional in Tokyo. Visitors explore a stack of evidence layers, step through a fictional demonstration investigation, and read about projects, skills, certifications and experience. Translucent glass panels over drifting orange light on black, with smooth motion, single page.">
+<meta name="description" content="Rohan Pawar, incident responder in Tokyo. Digital forensics, incident response and OT/ICS security: investigations, projects and skills.">
+<meta property="og:title" content="Rohan Pawar, incident response">
+<meta property="og:url" content="https://nrohanpawar.com/">
+<link rel="canonical" href="https://nrohanpawar.com/">
+<meta property="og:description" content="Digital forensics, incident response and OT/ICS security.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='160 160 480 480'%3E%3Crect x='160' y='160' width='480' height='480' rx='80' fill='%230A0A0A'/%3E%3Cpath d='M400 190 582 295V505L400 610 218 505V295Z' fill='none' stroke='%23FF6B1A' stroke-width='44' stroke-linejoin='round'/%3E%3Cpath d='M270 417H325L359 325 412 510 452 371 481 417H530' fill='none' stroke='%23F5F5F4' stroke-width='44' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap">
+<style>
+:root{--ink:#f5f5f4;--dim:#d3cbc5;--line:#ffffff2b;--hot:#ff6b1a;--ease:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:104px;scroll-behavior:smooth;background:#0a0a0a}
+body{margin:0;color-scheme:dark;color:var(--ink);font:17px/1.55 'Space Grotesk',Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd{margin:0}ul{padding:0;list-style:none}
+h1,h2{line-height:1.05;letter-spacing:-.03em;font-weight:600;text-wrap:balance}
+h1{font-size:clamp(34px,4.6vw,52px)}h2{font-size:clamp(32px,4vw,48px)}h3{font-size:21px;line-height:1.25;font-weight:600}
+p{max-width:66ch}a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+.band{padding-block:clamp(56px,8vw,112px)}.in{max-width:1240px;margin:auto;padding-inline:max(16px,4vw)}
+.lead{color:var(--dim);margin-top:16px}
+.glass{position:relative;border-radius:28px;border:1px solid #ffffff2e;background:radial-gradient(340px circle at var(--mx,-400px) var(--my,-400px),#ffffff24,transparent),linear-gradient(140deg,#ffffff24,#ffffff0b 42%,#ffffff17);box-shadow:inset 0 1px 0 #ffffff66,inset 0 -1px 0 #ffffff1a,0 24px 60px #0007;-webkit-backdrop-filter:blur(24px) saturate(170%);backdrop-filter:blur(24px) saturate(170%)}
+.sky{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}.sky i{position:absolute;width:90vmax;height:90vmax;border-radius:50%;background:radial-gradient(closest-side,var(--c),transparent)}
+.sky i:nth-child(1){--c:#c8480c99;right:-28vmax;top:-26vmax}.sky i:nth-child(2){--c:#7c2a0899;left:-42vmax;top:18vmax}.sky i:nth-child(3){--c:#ff8a4540;right:-8vmax;bottom:-58vmax}
+@media(min-width:800px){.sky i{animation:drift 26s ease-in-out infinite alternate}.sky i:nth-child(2){animation-duration:34s}.sky i:nth-child(3){animation-duration:21s}}
+@keyframes drift{to{transform:translate(-14vmax,10vmax) scale(1.18)}}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="sky" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<style>
+header{position:sticky;top:12px;z-index:5;padding-inline:max(12px,3vw)}
+header .in{display:flex;align-items:center;gap:24px;min-height:60px;padding-inline:22px;border-radius:32px;background-color:#1a121080}
+.logo{display:flex;align-items:center;gap:10px;font-size:23px;font-weight:600;letter-spacing:-.02em;text-decoration:none}
+.logo svg{width:34px}.logo b{color:var(--hot);font-weight:600}
+nav{margin-left:auto;display:flex;gap:4px}
+nav a{padding:9px 14px;border-radius:99px;text-decoration:none;font-size:16px;transition:background .35s}nav a:hover{background:#ffffff24}
+@media(max-width:640px){header .in{flex-wrap:wrap;gap:0;padding:10px 14px 4px;border-radius:26px}nav{width:100%;justify-content:space-between}nav a{font-size:15px;padding:11px 6px}html{scroll-padding-top:128px}}
+</style>
+<header><div class="in glass">
+<a class="logo" href="#top" aria-label="Rohan Pawar, home"><svg viewBox="180 160 440 480" aria-hidden="true"><path d="M400 180 590.5 290V510L400 620 209.5 510V290Z" fill="none" stroke="#ff6b1a" stroke-width="38" stroke-linejoin="round"/><path d="M255 417H325L359 325 412 510 452 371 481 417H545" fill="none" stroke="#f5f5f4" stroke-width="38" stroke-linejoin="round" stroke-linecap="round"/></svg><span>nrohan<b>pawar</b></span></a>
+<nav aria-label="Main"><a href="#cases">Cases</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Career</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<style>
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,4vw,64px);align-items:center;padding-block:clamp(32px,4vw,60px)}
+.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.go a,.step button{padding:12px 22px;border-radius:99px;text-decoration:none;font-weight:600;border:1px solid #ffffff4d;background:linear-gradient(#ffffff33,#ffffff12);box-shadow:inset 0 1px 0 #ffffff80;transition:transform .45s var(--ease),filter .3s}
+.go a:first-child,.step #next{color:#0a0a0a;border-color:#ffb68c;background:linear-gradient(#ff9b60,#ff6b1a 55%);box-shadow:inset 0 1px 0 #ffffffb3,0 10px 34px #ff6b1a66}
+.go a:hover,.step button:not(:disabled):hover{transform:scale(1.045);filter:brightness(1.1)}.go a:active,.step button:active{transform:scale(.97)}
+.scene{perspective:1100px}#stack{width:100%;max-height:640px;display:block;overflow:visible;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .9s var(--ease)}
+#stack g{cursor:pointer}#stack .body{opacity:.62;transition:opacity .6s var(--ease)}#stack g:hover .body{opacity:.82}#stack g.on .body{opacity:1}
+#stack .halo{opacity:0;transition:opacity .6s}#stack g.on .halo{opacity:1}
+#stack text{font-size:27px;font-weight:500;fill:#d8d0c9;transition:fill .5s,transform .6s var(--ease)}#stack g.on text{fill:#fff;font-weight:700;transform:translateX(10px)}
+#stack g:focus{outline:none}#stack g:focus-visible .top{stroke:#fff;stroke-width:6}
+.layer{margin-top:30px;padding:20px 24px;min-height:142px}.layer p{color:var(--dim);margin-top:6px}
+@media(max-width:700px){.hero .in{grid-template-columns:minmax(0,1fr)}#stack{max-height:430px}}
+</style>
+<main id="top">
+<section class="hero"><div class="in">
+<div>
+<h1>Rohan Pawar investigates cyber incidents, from inbox to plant floor</h1>
+<p class="lead">Incident responder in Tokyo, working across IT and OT. I turn scattered logs into one timeline, so people can decide what to do next.</p>
+<div class="go"><a href="#cases">Walk through a case</a><a href="#contact">Get in touch</a></div>
+<div class="layer glass" aria-live="polite"><h3 id="ln"></h3><p id="lt"></p></div>
+</div>
+<div class="scene"><svg id="stack" viewBox="0 0 560 620" role="group" aria-label="Five evidence layers with one attack path running through them. Choose a layer to read about it."></svg></div>
+</div></section>
+
+<style>
+.tag{display:inline-block;margin-top:18px;padding:8px 16px;border-radius:18px;border:1px solid #ffb68c80;background:#ff6b1a2e;font-size:15px}
+.board{margin-top:34px;padding:clamp(14px,2vw,26px)}
+.lanes{position:relative}.lane{display:grid;grid-template-columns:130px minmax(0,1fr);align-items:center;min-height:58px;border-top:1px solid #ffffff1f}.lane:first-of-type{border:0}
+.lane>b{font-weight:500}.track{position:relative;height:44px;margin-inline:14px}
+#route{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;fill:none;stroke-linecap:round}
+#route .all{stroke:#ffffff38;stroke-width:2;stroke-dasharray:2 7}#route .done{stroke:#ff8a45;stroke-width:4;transition:stroke-dashoffset .9s var(--ease)}
+.track button{position:absolute;z-index:1;top:7px;width:30px;height:30px;margin-left:-15px;padding:0;border-radius:50%;border:1px solid #ffffff80;background:#4b3a31;color:#fff;font-size:15px;font-weight:600;line-height:1;transition:transform .6s var(--ease),background .5s,box-shadow .5s,color .3s}
+.track button:hover{transform:scale(1.15)}.track button.seen{background:#f5f5f4;color:#0a0a0a}
+.track button.on{background:var(--hot);color:#0a0a0a;border-color:#ffd2b8;transform:scale(1.3);z-index:2;box-shadow:inset 0 1px 0 #ffffffb3,0 0 0 7px #ff6b1a40,0 0 30px #ff6b1a}
+.hours{position:relative;height:28px;margin:0 14px 0 144px;font-size:14px;color:var(--dim)}.hours span{position:absolute;transform:translateX(-50%)}
+.ev{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);overflow:hidden;margin-top:16px;min-height:270px}
+.ev>div{padding:clamp(20px,3vw,34px)}.ev>div+div{background:#0a0a0a80;border-left:1px solid #ffffff1f}
+.ev p{margin-top:12px;color:#e2dbd5}.ev time{color:#ff9b60;font-size:28px;font-weight:600}
+.ev pre{margin:12px 0 0;white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.65 ui-monospace,Menlo,Consolas,monospace;color:#ffd2b8}
+.step{display:flex;gap:10px;margin-top:18px;align-items:center}.step button{min-height:46px}.step button:disabled{opacity:.35;cursor:default}
+.end{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:48px}.end p{margin-top:8px;color:var(--dim)}
+@media(max-width:700px){.lane{grid-template-columns:minmax(0,1fr);padding-top:8px}.track{height:46px}.hours{margin-left:14px}.ev,.end{grid-template-columns:minmax(0,1fr)}.ev{min-height:470px}.ev>div+div{border:0}.track button{width:27px;height:27px;margin-left:-13px}}
+</style>
+<section id="cases" class="band"><div class="in">
+<h2>How I work a case: a vendor login that reached for the plant</h2>
+<p class="lead">Nine pieces of evidence, four sources, one night. Step through them in order, or jump to any point on the timeline. All times are UTC.</p>
+<p class="tag">Demonstration case. The company, systems and logs are fictional and written for this site.</p>
+<div class="board glass"><div class="lanes" id="lanes"></div><div class="hours" id="hours"></div></div>
+<div class="ev glass" aria-live="polite"><div><time id="et"></time><h3 id="eh"></h3><p id="ew"></p></div><div><h3 id="el"></h3><pre id="er"></pre></div></div>
+<div class="step"><button id="prev" type="button">Previous</button><button id="next" type="button">Next evidence</button><span id="ec"></span></div>
+<div class="end">
+<div><h3>Root cause</h3><p>A vendor remote-access account with a password but no second factor. Everything after that used valid credentials.</p></div>
+<div><h3>What I would fix first</h3><p>MFA on every remote path, separate admin accounts for IT and OT, and no direct remote desktop from the historian to engineering workstations.</p></div>
+<div><h3>What the evidence can't prove</h3><p>VPN logs only went back 30 days. Earlier use of the same account can't be ruled out, and the report should say so.</p></div>
+</div>
+</div></section>
+
+<style>
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:40px}
+.cards li{padding:clamp(22px,3vw,36px);display:flex;flex-direction:column;gap:12px;transition:transform .7s var(--ease),border-color .4s}.cards li:hover{transform:translateY(-6px);border-color:#ffffff66}
+.cards h3{font-size:26px}.cards p{color:var(--dim)}.cards span{align-self:flex-start;margin-top:auto;padding:6px 14px;border-radius:99px;font-size:15px;border:1px solid #ffffff59}.cards .live{background:linear-gradient(#ff9b60,#ff6b1a 60%);border-color:#ffb68c;color:#0a0a0a;font-weight:600}
+@media(max-width:700px){.cards{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="projects" class="band"><div class="in">
+<h2>What I'm building in the lab</h2>
+<p class="lead">Each project carries its real status. Write-ups are added here as the work is finished.</p>
+<ul class="cards" id="plist"></ul>
+</div></section>
+
+<style>
+.sk{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);margin-top:44px;align-items:start}
+.sk dt{font-size:21px;font-weight:600;margin-top:26px}.sk dt:first-child{margin-top:0}.sk dd{color:var(--dim);margin-top:4px}
+.cert{padding:clamp(20px,2.4vw,30px)}.cert li{padding:11px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px}.cert li span{color:var(--dim);text-align:right}
+.cert h3{margin-bottom:14px}.cert ul+h3{margin-top:34px}
+@media(max-width:760px){.sk{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="skills" class="band"><div class="in">
+<h2>Skills I've used on real work</h2>
+<div class="sk">
+<dl>
+<dt>Investigation</dt><dd>EDR alerts followed from first signal to customer report and remediation request. Phishing and business email compromise. Threat hunts based on hypotheses, indicators and MITRE ATT&amp;CK techniques.</dd>
+<dt>Cloud and identity logs</dt><dd>Azure sign-in, activity and audit logs. AWS CloudTrail, VPC Flow Logs and GuardDuty. Okta.</dd>
+<dt>Detection and tuning</dt><dd>SIEM detections written from incident findings, and false positives reduced through targeted allowlisting. Microsoft Sentinel and Defender alerts.</dd>
+<dt>OT and ICS</dt><dd>Alert triage and response for manufacturing sites, working with global security teams.</dd>
+<dt>Automation</dt><dd>PowerShell investigation scripts, written with AI assistance.</dd>
+<dt>Working with people</dt><dd>Incident communication in English and Japanese, security awareness training in Japanese, and mentoring of SOC analysts.</dd>
+</dl>
+<div class="cert glass">
+<h3>Certifications</h3><ul id="certs"></ul>
+<h3>Learning now</h3><ul id="learn"></ul>
+</div>
+</div>
+</div></section>
+
+<style>
+.career{color:#0a0a0a;padding:clamp(24px,4vw,60px);border-radius:36px;border-color:#ffc6a4;background:radial-gradient(420px circle at var(--mx,-500px) var(--my,-500px),#ffffff4d,transparent),linear-gradient(150deg,#ffa36bf2,#ff6b1aeb 45%,#f7762ee6)}#experience :focus-visible{outline-color:#0a0a0a}
+.job{margin-top:36px}.job li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:6px 40px;padding:22px 0;border-top:1px solid #0a0a0a73}
+.job b{display:block;font-weight:500}.job h3{font-size:25px}
+@media(max-width:700px){.job li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="experience" class="band"><div class="in"><div class="career glass">
+<h2>From overnight operations to incident response</h2>
+<ul class="job" id="jobs"></ul>
+</div></div></section>
+
+<style>
+#contact .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+#links{padding:14px 28px}#links a{display:flex;justify-content:space-between;gap:16px;padding:18px 0;border-top:1px solid var(--line);font-size:21px;text-decoration:none;overflow-wrap:anywhere;transition:color .3s}#links a:first-child{border:0}#links a:hover{color:#ff9b60}#links p{padding:14px 0;color:var(--dim)}
+footer{border-top:1px solid var(--line);color:var(--dim);font-size:15px}footer .in{padding-block:24px;display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+@media(max-width:700px){#contact .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="contact" class="band"><div class="in">
+<div><h2>Compare notes on an investigation</h2><p class="lead">I'm glad to hear from people working in DFIR, OT security and security operations, in Japan or elsewhere.</p></div>
+<div id="links" class="glass"></div>
+</div></section>
+</main>
+<footer><div class="in"><span>Rohan Pawar, Tokyo</span><span>Views here are my own. No employer or client data appears on this site.</span></div></footer>
+
+<script>
+{
+/* ===== EDIT THIS PART ===== */
+// Empty ones stay hidden. Email is left out on purpose, to avoid phishing and spam.
+const LINKS = { email: '', linkedin: 'https://www.linkedin.com/in/nrohanpawar/', github: 'https://github.com/nrohanpawar' };
+
+const PROJECTS = [
+ ['PII Watch','A browser extension to record the personal data I give to websites, show which combinations could identify me, and check for breached emails and passwords. Uses free services only.','In development',1],
+ ['Splunk investigation lab','A local Splunk Enterprise setup loaded with the public Boss of the SOC data. I use it to practise finding the right evidence under pressure.','Running',1],
+ ['Microsoft 365 E5 security lab','A small fictional company on Microsoft 365 E5, built and then secured from an incident responder\'s point of view: identity, endpoint, email and data protection.','Starts January 2027',0],
+ ['Enterprise home lab','A Proxmox server with Windows and Linux machines, Security Onion, SIEM, EDR and a segmented network for realistic attack and response practice.','Planned',0]
+];
+const CERTS = [['GICSP','Industrial security'],['Microsoft SC-200','Security operations'],['CrowdStrike CCFR','Falcon response'],['Cybereason CCTH','Threat hunting'],['BTL1','Blue team'],['CompTIA Security+','Foundations'],['CEH','Ethical hacking']];
+const LEARN = [['CCD','In progress'],['Master\'s, AI and cyber security','Amrita AHEAD'],['Python','Security automation'],['Splunk and SPL','Investigation']];
+const JOBS = [
+ ['Security Analyst, incident response','Global pharmaceutical company, Japan. Since 2023','Respond to IT and OT incidents, and connect teams in Japan and Asia Pacific with global security.'],
+ ['SOC and incident response','ACT, Japan','Ran investigations from EDR alert to customer report, helped build the SOC service, and mentored analysts.'],
+ ['SOC Analyst II','Open Systems, Bangalore','Investigated Microsoft security and network alerts around the clock, hunted for threats and supported major investigations.'],
+ ['System Engineer','Fidelity Investments, India','Kept production systems running, and moved into security through certifications and self-study.'],
+ ['Production support','NTT DATA, Bangalore. 2017 to 2020','Supported mainframe and batch systems on 24/7 shifts, and was promoted within two years. B.E. in Computer Science, 2017.']
+];
+/* ===== END OF EDIT PART ===== */
+
+const $=i=>document.getElementById(i);
+const LAYERS=[
+ ['Email','Phishing and business email compromise: who sent it, who opened it, and what the attacker did with the mailbox next.','#ff9a5c','#c9591c','#e9742f'],
+ ['Identity','Okta and Azure sign-in logs show whether a login was really the user, and which systems it opened.','#ff7a2e','#b84209','#dc5a14'],
+ ['Endpoint','EDR telemetry shows what ran, what started it and what it touched. I hold CrowdStrike and Cybereason certifications.','#ec5a12','#96350a','#bd450c'],
+ ['Network','Flow records and network monitoring reveal movement between machines, even where no agent is installed.','#bd440b','#6f2606','#8f3208'],
+ ['Plant floor','On industrial systems, safety and production come first. The right response may be to isolate a connection and leave the line running.','#8a3109','#481804','#642206']];
+const cx=196,rx=182,ry=62,t=16,cy=i=>96+i*108,dx=[-40,46,-30,52,0];
+const P=a=>a.map(p=>p.join()).join(' ');
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,EASE='cubic-bezier(.22,1,.36,1)';
+const move=(el,from,o={})=>calm||el.animate([from,{opacity:1,transform:'none'}],{duration:900,easing:EASE,fill:'backwards',...o});
+let s=`<defs><linearGradient id="shine" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".62"/><stop offset=".38" stop-color="#fff" stop-opacity=".06"/><stop offset=".62" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".3"/></linearGradient><radialGradient id="glow"><stop offset="0" stop-color="#ff7a2e" stop-opacity=".75"/><stop offset="1" stop-color="#ff7a2e" stop-opacity="0"/></radialGradient><radialGradient id="spark"><stop offset="0" stop-color="#fff"/><stop offset=".3" stop-color="#ffe0cc"/><stop offset="1" stop-color="#ff6b1a" stop-opacity="0"/></radialGradient></defs>`;
+const pt=i=>[cx+dx[i],cy(i)+26];
+for(let i=4;i>=0;i--){const y=cy(i),[n,,c,d,e]=LAYERS[i],l=cx-rx,r=cx+rx,a=cx-rx/2,b=cx+rx/2,top=P([[l,y],[a,y-ry],[b,y-ry],[r,y],[b,y+ry],[a,y+ry]]),[x1,y1]=pt(i),[x0,y0]=i?pt(i-1):[cx+dx[0],0];
+ s+=`<g data-i="${i}" tabindex="0" role="button" aria-label="${n}"><ellipse class="halo" cx="${cx}" cy="${y+12}" rx="${rx*1.35}" ry="${ry*1.7}" fill="url(#glow)"/><g class="body">
+ <polygon points="${P([[l,y],[a,y+ry],[a,y+ry+t],[l,y+t]])}" fill="${d}"/><polygon points="${P([[a,y+ry],[b,y+ry],[b,y+ry+t],[a,y+ry+t]])}" fill="${e}"/><polygon points="${P([[b,y+ry],[r,y],[r,y+t],[b,y+ry+t]])}" fill="${d}"/>
+ <polygon points="${top}" fill="${c}" fill-opacity=".8"/><polygon class="top" points="${top}" fill="url(#shine)" stroke="#fff" stroke-opacity=".6" stroke-width="1.5" stroke-linejoin="round"/></g>
+ <text x="${r+16}" y="${y+9}">${n}</text></g>
+ <path class="seg" d="M${x0} ${y0}L${x1} ${y1}" stroke="#fff" stroke-opacity=".8" stroke-width="4" stroke-linecap="round" pointer-events="none"/><circle cx="${x1}" cy="${y1}" r="9" fill="#fff" pointer-events="none"/>`}
+const line='M'+[[cx+dx[0],0],0,1,2,3,4].map(p=>(Array.isArray(p)?p:pt(p)).join(' ')).join('L');
+if(!calm)s+=`<circle r="24" fill="url(#spark)" pointer-events="none"><animateMotion dur="5s" repeatCount="indefinite" path="${line}" calcMode="spline" keyTimes="0;1" keyPoints="0;1" keySplines=".45 0 .55 1"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.88;1" dur="5s" repeatCount="indefinite"/></circle>`;
+$('stack').innerHTML=s;
+const gs=[...$('stack').querySelectorAll('g[data-i]')];
+const pick=i=>{gs.forEach(g=>{const on=+g.dataset.i===i;g.classList.toggle('on',on);g.setAttribute('aria-pressed',on)});$('ln').textContent=LAYERS[i][0];$('lt').textContent=LAYERS[i][1];move($('ln'),{opacity:0,transform:'translateY(10px)'},{duration:600});move($('lt'),{opacity:0,transform:'translateY(16px)'},{duration:700})};
+gs.forEach(g=>{g.onclick=()=>pick(+g.dataset.i);g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(+g.dataset.i)}}});
+pick(4);
+gs.forEach(g=>move(g,{opacity:0,transform:'translateY(-70px)'},{duration:1300,delay:(4-g.dataset.i)*110}));
+const scene=document.querySelector('.scene');
+if(!calm&&matchMedia('(hover:hover)').matches){
+ scene.onpointermove=e=>{const b=scene.getBoundingClientRect();$('stack').style.setProperty('--ry',((e.clientX-b.left)/b.width-.5)*16+'deg');$('stack').style.setProperty('--rx',(.5-(e.clientY-b.top)/b.height)*12+'deg')};
+ scene.onpointerleave=()=>{$('stack').style.removeProperty('--ry');$('stack').style.removeProperty('--rx')};
+ addEventListener('pointermove',e=>{const g=e.target.closest?.('.glass');if(g){const b=g.getBoundingClientRect();g.style.setProperty('--mx',e.clientX-b.left+'px');g.style.setProperty('--my',e.clientY-b.top+'px')}},{passive:true});
+}
+
+const LANES=['Remote access','Windows hosts','Plant network','Decisions'];
+const EV=[
+ [0,'01:12','A vendor account signs in','The login succeeded, but it came from a hosting provider the vendor had never used, at an unusual hour, with no second factor. On its own this is only suspicious. I note it and look for what the session touched.','VPN log','user=vendor02 result=success\nsrc=203.0.113.44 mfa=none\nassigned_ip=10.20.8.31'],
+ [1,'01:19','The session reaches the jump server','Logon type 10 means remote desktop. The source address matches the one the VPN gave out, which ties the two logs to the same person.','Windows Security, JUMP01','EventID=4624 LogonType=10\nTargetUserName=vendor02\nIpAddress=10.20.8.31'],
+ [1,'01:31','Something reads credential memory','A process opened LSASS, where Windows holds credentials, with full access. A vendor maintenance job has no reason to do this. The case is now an intrusion. ATT&CK T1003.001.','Sysmon, JUMP01','EventID=10 (ProcessAccess)\nSourceImage=C:\\Users\\vendor02\\AppData\\Local\\Temp\\up.exe\nTargetImage=C:\\Windows\\System32\\lsass.exe\nGrantedAccess=0x1FFFFF'],
+ [1,'01:44','A different account appears on the historian','Thirteen minutes later, an OT administrator account logs on from the same jump server. The likely explanation is a stolen credential, so I treat that account as compromised too.','Windows Security, HIST01','EventID=4624 LogonType=3\nTargetUserName=ot-admin\nAuthenticationPackage=NTLM\nIpAddress=10.20.4.10 (JUMP01)'],
+ [1,'01:53','A new service gives them a foothold','The service was installed from a temporary folder under a harmless-looking name. I preserve the file and the event log before anyone cleans the machine. ATT&CK T1543.003.','Windows System, HIST01','EventID=7045\nServiceName=HistSyncHelper\nImagePath=C:\\Windows\\Temp\\hsh.exe\nAccountName=LocalSystem'],
+ [2,'02:03','The historian contacts an engineering workstation','This connection has never been seen before, and that workstation can change controller logic. The first alert fires here, 51 minutes after the login.','OT network sensor','alert="first seen connection"\nsrc=HIST01 dst=EWS02\nproto=tcp dport=3389'],
+ [3,'02:11','Cut the connection, keep the line running','The shift engineer confirms that the controllers run without the historian. Blocking traffic between IT and OT stops the attacker, while shutting down the line would add risk and gain nothing.','Decision record','Action: block IT to OT at the firewall\nAgreed with: shift engineer\nProduction impact: historian data delayed\nRolled back by: OT on-call, after review'],
+ [3,'02:20','Close the way back in','Both accounts are disabled together and the VPN session is ended. Doing one at a time would warn the attacker and leave the other door open. JUMP01 and HIST01 are isolated but stay powered on to preserve memory.','Decision record','Disabled: vendor02, ot-admin\nEnded: VPN session 10.20.8.31\nIsolated: JUMP01, HIST01 (powered on)\nNext: memory capture, then disk'],
+ [2,'02:40','Check that the controllers are untouched','Engineering compares the running controller program with the last approved backup. They match, and EWS02 shows no successful logon from the historian. The attacker got close, but there is no sign that they changed the process.','Engineering check','PLC project vs approved backup: match\nEWS02 logons from HIST01: 0 successful\nChecked by: controls engineer']];
+const pos=x=>{const [h,m]=x.split(':');return h*60+ +m-65};
+$('lanes').innerHTML='<svg id="route" aria-hidden="true"><path class="all"/><path class="done"/></svg>'+LANES.map((l,k)=>`<div class="lane"><b>${l}</b><div class="track">${EV.map((e,i)=>e[0]===k?`<button type="button" data-i="${i}" style="left:${pos(e[1])}%" aria-label="Evidence ${i+1}, ${e[1]}, ${e[2]}">${i+1}</button>`:'').join('')}</div></div>`).join('');
+$('hours').innerHTML=['01:15','01:45','02:15','02:45'].map(h=>`<span style="left:${pos(h)}%">${h}</span>`).join('');
+const dots=[...$('lanes').querySelectorAll('button')];let cur=0;
+let cum=[];const done=$('route').querySelector('.done');
+const reach=()=>{done.style.strokeDashoffset=cum.at(-1)-cum[cur]};
+const route=()=>{const o=$('lanes').getBoundingClientRect(),p=dots.slice().sort((a,b)=>a.dataset.i-b.dataset.i).map(d=>{const t=d.parentElement.getBoundingClientRect();return[t.left-o.left+t.width*parseFloat(d.style.left)/100,t.top-o.top+22]});
+ let d=`M${p[0]}`;cum=[0];for(let i=1;i<p.length;i++){const m=(p[i-1][0]+p[i][0])/2;d+=`C${m} ${p[i-1][1]} ${m} ${p[i][1]} ${p[i]}`;done.setAttribute('d',d);cum.push(done.getTotalLength())}
+ $('route').querySelector('.all').setAttribute('d',d);done.style.strokeDasharray=cum.at(-1);reach()};
+const show=i=>{cur=i;if(cum.length)reach();document.querySelectorAll('.ev>div>*').forEach((n,k)=>move(n,{opacity:0,transform:'translateY(18px)'},{duration:650,delay:k*45}));const e=EV[i];$('et').textContent=e[1];$('eh').textContent=e[2];$('ew').textContent=e[3];$('el').textContent=e[4];$('er').textContent=e[5];$('ec').textContent=`${i+1} of ${EV.length}`;
+ dots.forEach(d=>{const n=+d.dataset.i;d.classList.toggle('on',n===i);d.classList.toggle('seen',n<i);d.setAttribute('aria-pressed',n===i)});$('prev').disabled=!i;$('next').disabled=i===EV.length-1};
+dots.forEach(d=>d.onclick=()=>show(+d.dataset.i));$('prev').onclick=()=>show(cur-1);$('next').onclick=()=>show(cur+1);show(5);const lanesRO=new ResizeObserver(route);lanesRO.observe($('lanes'));
+
+$('plist').innerHTML=PROJECTS.map(([n,d,st,l])=>`<li class="glass"><h3>${n}</h3><p>${d}</p><span class="${l?'live':''}">${st}</span></li>`).join('');
+const two=a=>a.map(([x,y])=>`<li>${x}<span>${y}</span></li>`).join('');
+$('certs').innerHTML=two(CERTS);$('learn').innerHTML=two(LEARN);
+$('jobs').innerHTML=JOBS.map(([r,c,d])=>`<li><div><h3>${r}</h3><b>${c}</b></div><p>${d}</p></li>`).join('');
+const L=[LINKS.email&&['Email','mailto:'+LINKS.email,LINKS.email],LINKS.linkedin&&['LinkedIn',LINKS.linkedin,'in/nrohanpawar'],LINKS.github&&['GitHub',LINKS.github,'nrohanpawar']].filter(Boolean);
+$('links').innerHTML=L.length?L.map(([n,h,v])=>`<a href="${h}"><span>${n}</span><span>${v}</span></a>`).join(''):'<p>Contact links are being added.</p>';
+// Sections glide in as they enter the screen; without scripting or with reduced motion they are simply there.
+const seen=new IntersectionObserver(es=>{let k=0;es.forEach(e=>{if(e.isIntersecting){seen.unobserve(e.target);move(e.target,{opacity:0,transform:'translateY(44px) scale(.985)'},{duration:1100,delay:k++*70})}})});
+if(!calm)document.querySelectorAll('.hero h1,.hero .lead,.go,.layer,.band h2,.band .lead,.tag,.board,.ev,.end>div,.cards li,.sk dl,.cert,.job li,#links').forEach(n=>seen.observe(n));
+}
+</script>
+</body>
+</html>
